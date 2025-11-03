@@ -20,3 +20,6 @@ Here's a representation of a linked list:
 ```
 [ NODE(head) ] -> [ NODE ] -> [ NODE(tail) ] -> null
 ```
+
+In this project I created a LinkedList class which has various methods that can
+add, insert, find, or remove data from the LinkedList.
